@@ -1,0 +1,12 @@
+# Never commit raw Bluetooth captures or Android bugreports (contain private MACs/serials)
+*.log
+*.pcap
+*.pcapng
+*.zip
+btsnoop*
+bugreport*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
